@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "renfe": {
+      "type": "http",
+      "url": "https://reforma-digital.es/mcp/renfe"
+    }
+  }
+}
